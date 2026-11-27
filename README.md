@@ -1,16 +1,74 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Ctrlm0nster/Ctrlm0nster** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Parth Sachin Bhardwaj 👋
 
-Here are some ideas to get you started:
+### I build at the intersection of systems, data, and Linux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://github.com/Ctrlm0nster">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=720&lines=Building+systems+in+modern+C%2B%2B;Turning+public+data+into+clear+stories;Tuning+Linux+until+it+feels+like+home" alt="Typing introduction" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20" />
+  <img src="https://img.shields.io/badge/R-Data%20Analysis-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R data analysis" />
+  <img src="https://img.shields.io/badge/Vulkan-1.3-AC162C?style=for-the-badge&logo=vulkan&logoColor=white" alt="Vulkan 1.3" />
+  <img src="https://img.shields.io/badge/Arch-Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white" alt="Arch Linux" />
+</p>
+
+</div>
+
+## A little about me
+
+I'm a C++ and R enthusiast from India who likes projects with something real to uncover—whether that means tracing an electrical signal through an Enigma rotor, extracting a responsible story from public data, or making a Linux desktop work exactly the way I want.
+
+- 🔭 Currently building **[Enigma Workbench](https://github.com/Ctrlm0nster/Enigma)**, an authentic C++20 simulator and Bombe cryptanalysis engine with a Vulkan-powered interface.
+- 📊 I use **R, Quarto, and Shiny** to turn open government data into reproducible analysis.
+- 🐧 My daily environment is **Arch Linux + Hyprland**, customized with Lua and shell automation.
+- 🧠 I learn best by building: algorithms, visual tools, data pipelines, and small experiments that explain themselves.
+
+## Featured work
+
+| Project | What makes it interesting | Built with |
+| :--- | :--- | :--- |
+| **[Enigma Workbench](https://github.com/Ctrlm0nster/Enigma)** · [live documentation](https://ctrlm0nster.github.io/Enigma/) | An electromechanical Enigma simulator and Turing–Welchman Bombe engine, with historically accurate rotor behavior and real-time signal tracing. | `C++20` `Vulkan 1.3` `CMake` |
+| **[Crime Victims Analysis](https://github.com/Ctrlm0nster/Crime_Victims_analysis_in_India_2022_using_R)** | A reproducible analysis of NCRB 2022 open data, with validation, visual reporting, and careful interpretation of sensitive statistics. | `R` `Quarto` `Shiny` |
+| **[Hyprland Dotfiles](https://github.com/Ctrlm0nster/Hyprland-Config-dot-file)** | A modular desktop setup with native Lua configuration, dynamic wallpaper-based theming, reflected keybindings, and hot-reloadable animations. | `Lua` `Shell` `Hyprland` |
+
+## Toolbox
+
+<div align="center">
+
+[![Core tools](https://skillicons.dev/icons?i=cpp,cmake,python,lua,bash,html,css,git,github,linux,arch&perline=11)](https://skillicons.dev)
+
+<sub>Also working with R, Vulkan, Quarto, Shiny, GLFW, Ninja, and the Linux graphics stack.</sub>
+
+</div>
+
+## GitHub, at a glance
+
+<div align="center">
+  <a href="https://github.com/Ctrlm0nster">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ctrlm0nster&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=transparent&title_color=36BCF7&icon_color=36BCF7" alt="Parth's GitHub statistics" />
+  </a>
+  <a href="https://github.com/Ctrlm0nster?tab=repositories">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ctrlm0nster&layout=compact&langs_count=6&hide_border=true&theme=transparent&title_color=36BCF7" alt="Most used languages" />
+  </a>
+</div>
+
+> The language card reflects public repository bytes, not a ranking of proficiency.
+
+## Contributions, in motion
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ctrlm0nster/Ctrlm0nster/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ctrlm0nster/Ctrlm0nster/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving through Parth's GitHub contribution graph" src="https://raw.githubusercontent.com/Ctrlm0nster/Ctrlm0nster/output/github-contribution-grid-snake.svg" />
+</picture>
+
+<br />
+
+<sub>Curiosity is the thread connecting everything here. If a project catches your eye, open an issue and say hello.</sub>
+
+</div>
