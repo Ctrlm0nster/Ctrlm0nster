@@ -38,9 +38,20 @@ I'm a C++ and R enthusiast from India who likes projects with something real to 
 
 <div align="center">
 
-[![Core tools](https://skillicons.dev/icons?i=cpp,cmake,python,lua,bash,html,css,git,github,linux,arch&perline=11)](https://skillicons.dev)
+<p>
+  <a href="https://skillicons.dev">
+    <img height="48" src="https://skillicons.dev/icons?i=cpp,r,cmake,python,lua" alt="C++, R, CMake, Python, and Lua" />
+  </a>
+  <a href="https://www.vulkan.org/">
+    <img width="48" height="48" src="https://cdn.simpleicons.org/vulkan/E95861" alt="Vulkan" />
+  </a>
+  <br />
+  <a href="https://skillicons.dev">
+    <img height="48" src="https://skillicons.dev/icons?i=bash,css,git,github,linux,arch" alt="Bash, CSS, Git, GitHub, Linux, and Arch Linux" />
+  </a>
+</p>
 
-<sub>Also working with R, Vulkan, Quarto, Shiny, GLFW, Ninja, and the Linux graphics stack.</sub>
+<sub>I also use Quarto, Shiny, GLFW, and Ninja.</sub>
 
 </div>
 
