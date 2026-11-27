@@ -19,12 +19,12 @@
 
 ## A little about me
 
-I'm a C++ and R enthusiast from India who likes projects with something real to uncover—whether that means tracing an electrical signal through an Enigma rotor, extracting a responsible story from public data, or making a Linux desktop work exactly the way I want.
+I'm a C++ and R enthusiast from India. I like learning by building an example I can test myself. Here are a few things I keep coming back to.
 
-- 🔭 Currently building **[Enigma Workbench](https://github.com/Ctrlm0nster/Enigma)**, an authentic C++20 simulator and Bombe cryptanalysis engine with a Vulkan-powered interface.
-- 📊 I use **R, Quarto, and Shiny** to turn open government data into reproducible analysis.
-- 🐧 My daily environment is **Arch Linux + Hyprland**, customized with Lua and shell automation.
-- 🧠 I learn best by building: algorithms, visual tools, data pipelines, and small experiments that explain themselves.
+- **Historical ciphers and graphics.** I like seeing how old machines work. In Enigma Workbench, I can follow the signal from a keypress through the rotors to the lampboard.
+- **Algorithms.** I enjoy comparing different ways to solve the same problem. One of my C++ experiments compares Karatsuba with basic binary multiplication. [See the experiment](https://github.com/Ctrlm0nster/Karatsuba_multiplication)
+- **Open data.** With R, I'm interested in the steps that make a result useful to someone else, from checking the source data to writing a report they can reproduce.
+- **Linux desktops.** I enjoy making my desktop fit how I work. That can be as small as a shell script or as involved as a Hyprland setup with a searchable menu for my keybindings.
 
 ## Featured work
 
@@ -78,8 +78,8 @@ I'm a C++ and R enthusiast from India who likes projects with something real to 
   <img alt="Animated snake moving through Parth's GitHub contribution graph" src="https://raw.githubusercontent.com/Ctrlm0nster/Ctrlm0nster/output/github-contribution-grid-snake.svg" />
 </picture>
 
-<br />
-
-<sub>Curiosity is the thread connecting everything here. If a project catches your eye, open an issue and say hello.</sub>
-
 </div>
+
+## Say hello
+
+If you're curious about a project or have an idea for it, feel free to open an issue. I'd also love to see what you've made if you're exploring any of the same things.
